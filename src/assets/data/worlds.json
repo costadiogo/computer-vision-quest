@@ -1,0 +1,64 @@
+[
+  {
+    "id": "mundo-1",
+    "numero": "Mundo 01",
+    "titulo": "Fundamentos Matemáticos",
+    "subtitulo": "Fase 1 · Base Matemática para IA, ML e Visão Computacional",
+    "semanas": "Semanas 49/2026 a 09/2027 (13 semanas)",
+    "casasCount": "6 Casas + Templo do Grande Mestre",
+    "unlocked": true,
+    "resumo": "Construir a base matemática suficiente para iniciar ML e DL com compreensão, resolvendo exercícios básicos/intermediários e interpretando resultados com Python/NumPy.",
+    "objetivoSaida": "Manipular vetores e matrizes, compreender derivadas parciais e gradientes, interpretar probabilidade e estatística básicas e explicar a ideia de otimização.",
+    "rotina": "Carga normal: 4h/dia útil (Seg a Sex, 20h/sem) | Férias (04/01 a 18/04/2027): meta 6h/dia útil (até 30h/sem). Sáb/Dom: descanso."
+  },
+  {
+    "id": "mundo-2",
+    "numero": "Mundo 02",
+    "titulo": "Machine Learning e Deep Learning",
+    "subtitulo": "Fase 2 · Algoritmos Clássicos, Redes Neurais e PyTorch",
+    "semanas": "Semanas 10 a 15/2027 (e continuação na trilha)",
+    "casasCount": "Bloqueado até concluir o Mundo 01",
+    "unlocked": false,
+    "resumo": "Sair da análise de dados e dos algoritmos clássicos de ML até redes neurais treinadas com PyTorch, entendendo avaliação, generalização e otimização."
+  },
+  {
+    "id": "mundo-3",
+    "numero": "Mundo 03",
+    "titulo": "Computer Vision",
+    "subtitulo": "Fase 3 · OpenCV, CNNs, Detecção (YOLO), Segmentação e Tracking",
+    "semanas": "Semanas 16 a 37/2027",
+    "casasCount": "Bloqueado até concluir o Mundo 02",
+    "unlocked": false,
+    "resumo": "Transformar imagens e vídeos em dados utilizáveis por algoritmos e desenvolver aplicação de inspeção visual com dataset, treinamento, inferência e métricas."
+  },
+  {
+    "id": "mundo-4",
+    "numero": "Mundo 04",
+    "titulo": "3D Computer Vision e Perception Engineering",
+    "subtitulo": "Fase 4 · Geometria de Câmera, Stereo, LiDAR, Point Clouds e Sensor Fusion",
+    "semanas": "Semanas 38/2027 a 07/2028",
+    "casasCount": "Bloqueado até concluir o Mundo 03",
+    "unlocked": false,
+    "resumo": "Avançar de imagens 2D para a compreensão geométrica do ambiente: câmeras, profundidade, movimento, nuvens de pontos, LiDAR e fusão de sensores."
+  },
+  {
+    "id": "mundo-5",
+    "numero": "Mundo 05",
+    "titulo": "Robotics e Autonomous Systems",
+    "subtitulo": "Fase 5 · C++, ROS 2, Gazebo, RViz, SLAM e Navegação Autônoma",
+    "semanas": "Semanas 08 a 27/2028",
+    "casasCount": "Bloqueado até concluir o Mundo 04",
+    "unlocked": false,
+    "resumo": "Integrar percepção e software com sistemas robóticos simulados, aprendendo C++, ROS 2, cinemática, localização, SLAM e Navigation2."
+  },
+  {
+    "id": "mundo-6",
+    "numero": "Mundo 06",
+    "titulo": "Especialização e Engenharia de Sistemas de Percepção",
+    "subtitulo": "Fase 6 · CUDA, ONNX, TensorRT, Edge AI (Jetson), Docker e VLMs",
+    "semanas": "Semanas 28 a 48/2028",
+    "casasCount": "Bloqueado até concluir o Mundo 05",
+    "unlocked": false,
+    "resumo": "Consolidar a percepção autônoma em uma plataforma de engenharia otimizada, reproduzível e apresentada como projeto final de portfólio."
+  }
+]

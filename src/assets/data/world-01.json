@@ -1,0 +1,817 @@
+{
+  "id": "mundo-01",
+  "casas": [
+    {
+      "id": "casa-01",
+      "ordem": "Casa 01",
+      "titulo": "Álgebra e Funções",
+      "cavaleiroNome": "Mu de Áries",
+      "guardiao": "Mu de Áries · Guardião da Primeira Casa",
+      "falaGuardiao": "“Antes de erguer qualquer estrutura em Visão Computacional, repare e fortaleça suas bases algébricas como uma Muralha de Cristal.”",
+      "constelacao": "Áries",
+      "badgeColor": "text-amber-300 bg-amber-500/15 border-amber-400/40",
+      "semanasLabel": "Semanas 49 e 50/2026 (07/12/2026 a 18/12/2026)",
+      "resumoCurto": "Operações com reais e frações, potências/raízes, equações simples, funções, domínio/imagem, gráficos, exponenciais e logaritmos.",
+      "escopoEssencial": [
+        "Operações com reais e frações, potências e raízes",
+        "Equações simples (1º e 2º grau) e isolamento de variáveis",
+        "Conceito de função, domínio e imagem",
+        "Leitura de gráficos, funções lineares e quadráticas",
+        "Funções exponenciais e logaritmos",
+        "Produtos notáveis e fatoração apenas no nível necessário para manipular expressões"
+      ],
+      "escopoComplementar": "Composição e função inversa apenas em nível conceitual; não aprofundar famílias extensas de funções.",
+      "escopoAdiar": "Não seguir trilhas completas extensas de álgebra além dos itens essenciais indicados.",
+      "svgSymbol": "<svg viewBox=\"0 0 64 64\" class=\"w-9 h-9 text-amber-300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\">\n    <path d=\"M16 24 C10 14, 26 10, 32 28 C38 10, 54 14, 48 24 C43 32, 34 36, 32 52 C30 36, 21 32, 16 24 Z\" fill=\"rgba(251,191,36,0.15)\"/>\n    <circle cx=\"32\" cy=\"14\" r=\"2.5\" fill=\"currentColor\"/>\n  </svg>",
+      "semanas": [
+        {
+          "id": "sem-49-2026",
+          "titulo": "Semana 49/2026 — 07/12/2026 a 11/12/2026",
+          "focoEssencial": "Operações com números reais e frações, potências e raízes, manipulação de expressões e equações simples.",
+          "focoComplementar": "Produtos notáveis e fatoração somente quando ajudarem a simplificar expressões.",
+          "orientacao": "Selecionar operações, frações, potências/raízes, simplificação e equações simples; não seguir a trilha completa de álgebra.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — Introdução à álgebra (expressões)",
+              "url": "https://pt.khanacademy.org/math/algebra-home/alg-intro-to-algebra/alg-manipulating-expressions",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Equações lineares básicas",
+              "url": "https://pt.khanacademy.org/math/algebra-home",
+              "tipo": "Curso Interativo (PT-BR)"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w49-seg",
+              "dia": "Segunda (07/12/2026)",
+              "texto": "Revisar operações com números reais, sinais, frações e ordem das operações."
+            },
+            {
+              "id": "w49-ter",
+              "dia": "Terça (08/12/2026)",
+              "texto": "Praticar potências, raízes e simplificação de expressões; fatoração apenas se necessário."
+            },
+            {
+              "id": "w49-qua",
+              "dia": "Quarta (09/12/2026)",
+              "texto": "Resolver equações de 1º e 2º grau simples e isolar variáveis em fórmulas."
+            },
+            {
+              "id": "w49-qui",
+              "dia": "Quinta (10/12/2026)",
+              "texto": "Resolver problemas curtos de manipulação algébrica; conferir alguns resultados com Python."
+            },
+            {
+              "id": "w49-sex",
+              "dia": "Sexta (11/12/2026)",
+              "texto": "Revisão ativa e lista de exercícios sem consulta; registrar somente as lacunas recorrentes."
+            }
+          ]
+        },
+        {
+          "id": "sem-50-2026",
+          "titulo": "Semana 50/2026 — 14/12/2026 a 18/12/2026",
+          "focoEssencial": "Conceito de função, variável independente/dependente, domínio e imagem, leitura de gráficos, funções lineares e quadráticas, exponenciais e logaritmos.",
+          "focoComplementar": "Composição e inversa em nível conceitual; não aprofundar famílias extensas de funções.",
+          "orientacao": "Focar em lineares, quadráticas, exponenciais e logaritmos; composição/inversa apenas conceitualmente.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — Funções: domínio, imagem e gráficos",
+              "url": "https://pt.khanacademy.org/math/algebra-home/alg-functions",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Equações, funções e gráficos lineares",
+              "url": "https://pt.khanacademy.org/math/algebra-home/alg-linear-eq-func",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Funções exponenciais e logarítmicas",
+              "url": "https://pt.khanacademy.org/math/algebra/logarithms-tutorial",
+              "tipo": "Curso Interativo (PT-BR)"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w50-seg",
+              "dia": "Segunda (14/12/2026)",
+              "texto": "Compreender função, variável, domínio, imagem e leitura de gráficos."
+            },
+            {
+              "id": "w50-ter",
+              "dia": "Terça (15/12/2026)",
+              "texto": "Interpretar funções lineares e quadráticas, inclinação, zeros e comportamento do gráfico."
+            },
+            {
+              "id": "w50-qua",
+              "dia": "Quarta (16/12/2026)",
+              "texto": "Entender exponenciais e logaritmos e suas aplicações como funções inversas."
+            },
+            {
+              "id": "w50-qui",
+              "dia": "Quinta (17/12/2026)",
+              "texto": "Plotar exemplos com NumPy/Matplotlib e relacionar fórmula e gráfico."
+            },
+            {
+              "id": "w50-sex",
+              "dia": "Sexta (18/12/2026)",
+              "texto": "Resolver exercícios mistos e explicar o comportamento de cada função; configurar o ambiente se necessário."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casa-02",
+      "ordem": "Casa 02",
+      "titulo": "Álgebra Linear",
+      "cavaleiroNome": "Aldebaran de Touro",
+      "guardiao": "Aldebaran de Touro · Guardião da Segunda Casa",
+      "falaGuardiao": "“Vetores e matrizes são a força bruta que sustenta cada tensor e imagem digital. Firme sua postura e domine o espaço vetorial!”",
+      "constelacao": "Touro",
+      "badgeColor": "text-yellow-300 bg-yellow-500/15 border-yellow-400/40",
+      "semanasLabel": "Semanas 51 e 52/2026 (21/12/2026 a 01/01/2027)",
+      "resumoCurto": "Escalares, vetores, norma, produto escalar, matrizes, transposta, identidade, multiplicação matricial e sistemas lineares simples.",
+      "escopoEssencial": [
+        "Escalares, vetores, componentes e dimensões",
+        "Soma/subtração, multiplicação por escalar, norma e distância",
+        "Produto escalar e interpretação geométrica",
+        "Matrizes, transposta, matriz identidade e operações básicas",
+        "Multiplicação matriz-vetor e matriz-matriz",
+        "Sistemas lineares simples"
+      ],
+      "escopoComplementar": "Autovalores/autovetores, SVD, interpretação geométrica e noção de matriz inversa (sem exigir domínio).",
+      "escopoAdiar": "Demonstrações abstratas de espaços vetoriais, determinantes e inversas além do conceito.",
+      "svgSymbol": "<svg viewBox=\"0 0 64 64\" class=\"w-9 h-9 text-amber-300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\">\n    <circle cx=\"32\" cy=\"36\" r=\"14\" fill=\"rgba(251,191,36,0.15)\"/>\n    <path d=\"M14 14 C14 24, 22 26, 26 24 M50 14 C50 24, 42 26, 38 24\" stroke-linecap=\"round\"/>\n  </svg>",
+      "semanas": [
+        {
+          "id": "sem-51-2026",
+          "titulo": "Semana 51/2026 — 21/12/2026 a 25/12/2026",
+          "focoEssencial": "Escalares e vetores, componentes e dimensões, soma/subtração, multiplicação por escalar, norma, distância e produto escalar, com interpretação geométrica.",
+          "focoComplementar": "Não é necessário: formalismo abstrato de espaços vetoriais.",
+          "orientacao": "Priorizar escalares, componentes, soma/subtração, norma, distância e produto escalar; a ementa da USP Aberta serve como referência de tópicos, não como obrigação de cursar as 90 horas.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — Vetores: componentes, magnitude e operações",
+              "url": "https://pt.khanacademy.org/math/algebra-home/alg-vectors/alg-vector-basics",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "3Blue1Brown — Essence of Linear Algebra (EN, visual)",
+              "url": "https://www.3blue1brown.com/topics/linear-algebra",
+              "tipo": "Vídeos Visuais (EN)"
+            },
+            {
+              "titulo": "USP Aberta — SME0142 (referência de tópicos)",
+              "url": "https://uspaberta.ime.usp.br/disciplinas/SME0142",
+              "tipo": "Referência de Ementa (PT-BR)"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w51-seg",
+              "dia": "Segunda (21/12/2026)",
+              "texto": "Entender escalares, vetores, componentes, dimensões e notação."
+            },
+            {
+              "id": "w51-ter",
+              "dia": "Terça (22/12/2026)",
+              "texto": "Praticar soma, subtração, multiplicação por escalar, norma e distância."
+            },
+            {
+              "id": "w51-qua",
+              "dia": "Quarta (23/12/2026)",
+              "texto": "Estudar produto escalar, ângulo e interpretação geométrica básica."
+            },
+            {
+              "id": "w51-qui",
+              "dia": "Quinta (24/12/2026)",
+              "texto": "Implementar operações vetoriais com NumPy e conferir alguns cálculos manualmente."
+            },
+            {
+              "id": "w51-sex",
+              "dia": "Sexta (25/12/2026)",
+              "texto": "Resolver exercícios e explicar o significado geométrico dos resultados."
+            }
+          ]
+        },
+        {
+          "id": "sem-52-2026",
+          "titulo": "Semana 52/2026 — 28/12/2026 a 01/01/2027",
+          "focoEssencial": "Matrizes, dimensões, linhas/colunas, transposta, matriz identidade, operações, multiplicação matriz-vetor e matriz-matriz e sistemas lineares simples.",
+          "focoComplementar": "Interpretação geométrica e noção de matriz inversa; sem demonstrações ou técnicas avançadas.",
+          "orientacao": "Priorizar dimensões, transposta, identidade, operações, multiplicação e sistemas lineares simples; inversa e determinantes não são foco.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — Matrizes e operações",
+              "url": "https://pt.khanacademy.org/math/algebra-home/alg-matrices",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "NumPy — Linear algebra",
+              "url": "https://numpy.org/doc/stable/reference/routines.linalg.html",
+              "tipo": "Documentação Oficial"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w52-seg",
+              "dia": "Segunda (28/12/2026)",
+              "texto": "Estudar matrizes, dimensões, linhas, colunas, transposta e identidade."
+            },
+            {
+              "id": "w52-ter",
+              "dia": "Terça (29/12/2026)",
+              "texto": "Praticar soma, multiplicação por escalar e multiplicação matriz-vetor/matriz-matriz."
+            },
+            {
+              "id": "w52-qua",
+              "dia": "Quarta (30/12/2026)",
+              "texto": "Resolver sistemas lineares pequenos e entender o que significa uma solução."
+            },
+            {
+              "id": "w52-qui",
+              "dia": "Quinta (31/12/2026)",
+              "texto": "Conferir operações e sistemas com NumPy; observar dimensões e compatibilidade."
+            },
+            {
+              "id": "w52-sex",
+              "dia": "Sexta (01/01/2027)",
+              "texto": "Revisão cumulativa de vetores, matrizes e sistemas; identificar dúvidas para retomar depois."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casa-03",
+      "ordem": "Casa 03",
+      "titulo": "Cálculo Diferencial e Multivariável",
+      "cavaleiroNome": "Saga de Gêmeos",
+      "guardiao": "Saga de Gêmeos · Guardião da Terceira Casa",
+      "falaGuardiao": "“Contemple as múltiplas dimensões: derivadas parciais e o vetor gradiente revelam a direção exata onde a função se transforma.”",
+      "constelacao": "Gêmeos",
+      "badgeColor": "text-sky-300 bg-sky-500/15 border-sky-400/40",
+      "semanasLabel": "Semanas 1, 2 e 3/2027 (04/01/2027 a 22/01/2027 · Período de Férias)",
+      "resumoCurto": "Ideia de limite e continuidade, derivadas, regra da cadeia, derivadas parciais, gradiente e interpretação geométrica.",
+      "escopoEssencial": [
+        "Ideia intuitiva de limite e continuidade",
+        "Derivada como taxa de variação e inclinação da tangente",
+        "Regras básicas de derivação e regra da cadeia",
+        "Derivadas parciais e vetor gradiente",
+        "Regra da cadeia multivariável e interpretação geométrica"
+      ],
+      "escopoComplementar": "Reconhecer integral apenas como noção de acumulação/área.",
+      "escopoAdiar": "Formalismo epsilon-delta, técnicas de integração, integrais múltiplas, divergência, rotacional e Jacobiano.",
+      "svgSymbol": "<svg viewBox=\"0 0 64 64\" class=\"w-9 h-9 text-sky-300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\">\n    <path d=\"M16 14 H48 M16 50 H48 M24 14 V50 M40 14 V50\" stroke-linecap=\"round\"/>\n    <circle cx=\"32\" cy=\"32\" r=\"4\" fill=\"rgba(56,189,248,0.4)\"/>\n  </svg>",
+      "semanas": [
+        {
+          "id": "sem-01-2027",
+          "titulo": "Semana 1/2027 — 04/01/2027 a 08/01/2027",
+          "focoEssencial": "Taxa de variação média e instantânea, ideia intuitiva de limite, continuidade e derivada como inclinação/taxa de mudança.",
+          "focoComplementar": "Compreender o significado, sem exigir formalismo epsilon-delta.",
+          "orientacao": "Estudar interpretação gráfica e conceitual de limite, continuidade, taxa média e derivada; sem formalismo avançado.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — Limites e continuidade",
+              "url": "https://pt.khanacademy.org/math/differential-calculus",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Derivada como taxa de variação",
+              "url": "https://pt.khanacademy.org/math/differential-calculus/taking-derivatives",
+              "tipo": "Curso Interativo (PT-BR)"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w01-seg",
+              "dia": "Segunda (04/01/2027)",
+              "texto": "Interpretar limite como comportamento de uma função perto de um ponto."
+            },
+            {
+              "id": "w01-ter",
+              "dia": "Terça (05/01/2027)",
+              "texto": "Reconhecer continuidade e descontinuidade em gráficos e exemplos simples."
+            },
+            {
+              "id": "w01-qua",
+              "dia": "Quarta (06/01/2027)",
+              "texto": "Relacionar reta secante, taxa de variação média e inclinação."
+            },
+            {
+              "id": "w01-qui",
+              "dia": "Quinta (07/01/2027)",
+              "texto": "Visualizar a aproximação da reta tangente e a ideia de derivada com Python/NumPy."
+            },
+            {
+              "id": "w01-sex",
+              "dia": "Sexta (08/01/2027)",
+              "texto": "Resolver exercícios conceituais e gráficos; não gastar tempo com demonstrações formais."
+            }
+          ]
+        },
+        {
+          "id": "sem-02-2027",
+          "titulo": "Semana 2/2027 — 11/01/2027 a 15/01/2027",
+          "focoEssencial": "Derivadas de funções constantes, lineares, polinomiais, exponenciais e logarítmicas; regras da soma, potência, produto e quociente; regra da cadeia.",
+          "focoComplementar": "Foco: calcular e interpretar derivadas, não memorizar casos raros.",
+          "orientacao": "Priorizar regras da soma, potência, produto/quociente e cadeia; ignorar derivação implícita e tópicos especiais.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — Derivadas: definição e regras básicas",
+              "url": "https://pt.khanacademy.org/math/differential-calculus/taking-derivatives",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Regra da cadeia e derivadas exponenciais/logarítmicas",
+              "url": "https://pt.khanacademy.org/math/differential-calculus/dc-chain",
+              "tipo": "Curso Interativo (PT-BR)"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w02-seg",
+              "dia": "Segunda (11/01/2027)",
+              "texto": "Revisar a derivada como taxa instantânea e inclinação da tangente."
+            },
+            {
+              "id": "w02-ter",
+              "dia": "Terça (12/01/2027)",
+              "texto": "Praticar regras da soma, potência e constante; introduzir produto e quociente."
+            },
+            {
+              "id": "w02-qua",
+              "dia": "Quarta (13/01/2027)",
+              "texto": "Calcular derivadas de exponenciais/logaritmos e aplicar a regra da cadeia."
+            },
+            {
+              "id": "w02-qui",
+              "dia": "Quinta (14/01/2027)",
+              "texto": "Comparar derivadas analíticas com diferenças finitas em Python."
+            },
+            {
+              "id": "w02-sex",
+              "dia": "Sexta (15/01/2027)",
+              "texto": "Resolver exercícios de derivação e interpretar o sinal/magnitude da derivada."
+            }
+          ]
+        },
+        {
+          "id": "sem-03-2027",
+          "titulo": "Semana 3/2027 — 18/01/2027 a 22/01/2027",
+          "focoEssencial": "Funções de várias variáveis, derivadas parciais, gradiente e regra da cadeia multivariável em nível introdutório.",
+          "focoComplementar": "Reconhecer integral como acumulação/área; técnicas de integração e integrais múltiplas ficam fora do escopo desta fase.",
+          "orientacao": "Estudar parciais, gradiente e cadeia multivariável; deixar divergência, rotacional, Jacobiano e integrais múltiplas para depois.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — Derivadas parciais e gradiente",
+              "url": "https://pt.khanacademy.org/math/multivariable-calculus/multivariable-derivatives",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Regra da cadeia multivariável",
+              "url": "https://pt.khanacademy.org/math/multivariable-calculus/multivariable-derivatives/differentiating-vector-valued-functions/a/multivariable-chain-rule-simple-version",
+              "tipo": "Artigo & Prática"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w03-seg",
+              "dia": "Segunda (18/01/2027)",
+              "texto": "Entender funções de duas ou mais variáveis e visualizar superfícies simples."
+            },
+            {
+              "id": "w03-ter",
+              "dia": "Terça (19/01/2027)",
+              "texto": "Calcular derivadas parciais e interpretar a variação em cada direção."
+            },
+            {
+              "id": "w03-qua",
+              "dia": "Quarta (20/01/2027)",
+              "texto": "Estudar gradiente como vetor de derivadas parciais e regra da cadeia multivariável."
+            },
+            {
+              "id": "w03-qui",
+              "dia": "Quinta (21/01/2027)",
+              "texto": "Visualizar uma superfície e seu gradiente em notebook Python."
+            },
+            {
+              "id": "w03-sex",
+              "dia": "Sexta (22/01/2027)",
+              "texto": "Resolver exercícios integradores de derivadas e gradientes; apenas reconhecer a ideia de integral, sem estudar técnicas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casa-04",
+      "ordem": "Casa 04",
+      "titulo": "Probabilidade",
+      "cavaleiroNome": "Máscara da Morte de Câncer",
+      "guardiao": "Máscara da Morte de Câncer · Guardião da Quarta Casa",
+      "falaGuardiao": "“Entre a incerteza e o acaso, apenas quem domina a probabilidade condicional e o Teorema de Bayes enxerga através da névoa.”",
+      "constelacao": "Câncer",
+      "badgeColor": "text-purple-300 bg-purple-500/15 border-purple-400/40",
+      "semanasLabel": "Semanas 4 e 5/2027 (25/01/2027 a 05/02/2027 · Período de Férias)",
+      "resumoCurto": "Espaço amostral, eventos, probabilidade condicional, independência, Teorema de Bayes, variáveis aleatórias, esperança, variância e distribuições.",
+      "escopoEssencial": [
+        "Espaço amostral, eventos e regras básicas de probabilidade",
+        "Probabilidade condicional e independência",
+        "Teorema de Bayes e árvores de probabilidade",
+        "Variáveis aleatórias, esperança e variância",
+        "Distribuições básicas: Bernoulli, binomial e normal (nível conceitual)"
+      ],
+      "escopoComplementar": "Distribuições conjuntas e marginais em nível introdutório.",
+      "escopoAdiar": "Famílias avançadas e distribuições especializadas.",
+      "svgSymbol": "<svg viewBox=\"0 0 64 64\" class=\"w-9 h-9 text-purple-300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\">\n    <circle cx=\"22\" cy=\"24\" r=\"7\" fill=\"rgba(192,132,252,0.2)\"/>\n    <path d=\"M22 17 C36 17, 46 22, 48 30\" stroke-linecap=\"round\"/>\n    <circle cx=\"42\" cy=\"40\" r=\"7\" fill=\"rgba(192,132,252,0.2)\"/>\n    <path d=\"M42 47 C28 47, 18 42, 16 34\" stroke-linecap=\"round\"/>\n  </svg>",
+      "semanas": [
+        {
+          "id": "sem-04-2027",
+          "titulo": "Semana 4/2027 — 25/01/2027 a 29/01/2027",
+          "focoEssencial": "Experimento aleatório, espaço amostral, eventos, união/interseção/complemento e regras básicas de probabilidade.",
+          "focoComplementar": "Foco: calcular e interpretar probabilidades simples.",
+          "orientacao": "Focar nas seções de espaço amostral, eventos, probabilidade simples, união/interseção e regras básicas.",
+          "companheiros": [
+            {
+              "titulo": "UFES — slides: espaço amostral, eventos e regras de probabilidade (PDF)",
+              "url": "https://lecon.ufes.br/sites/lecon.ufes.br/files/field/anexo/slides_-_probabilidade.pdf",
+              "tipo": "Slides Acadêmicos (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Estatística e Probabilidade",
+              "url": "https://pt.khanacademy.org/math/statistics-probability",
+              "tipo": "Curso Interativo (PT-BR)"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w04-seg",
+              "dia": "Segunda (25/01/2027)",
+              "texto": "Entender experimento aleatório, espaço amostral e eventos."
+            },
+            {
+              "id": "w04-ter",
+              "dia": "Terça (26/01/2027)",
+              "texto": "Representar eventos com conjuntos e diagramas simples."
+            },
+            {
+              "id": "w04-qua",
+              "dia": "Quarta (27/01/2027)",
+              "texto": "Aplicar regras de união, interseção, complemento e probabilidade total em casos básicos."
+            },
+            {
+              "id": "w04-qui",
+              "dia": "Quinta (28/01/2027)",
+              "texto": "Simular eventos e frequências relativas em Python e comparar com a probabilidade teórica."
+            },
+            {
+              "id": "w04-sex",
+              "dia": "Sexta (29/01/2027)",
+              "texto": "Resolver problemas básicos e explicar o raciocínio utilizado."
+            }
+          ]
+        },
+        {
+          "id": "sem-05-2027",
+          "titulo": "Semana 5/2027 — 01/02/2027 a 05/02/2027",
+          "focoEssencial": "Probabilidade condicional, independência, teorema de Bayes, variáveis aleatórias, esperança e variância. Conhecer as distribuições Bernoulli, binomial e normal em nível introdutório.",
+          "focoComplementar": "Não aprofundar: famílias avançadas de distribuições.",
+          "orientacao": "Selecionar condicional, independência, Bayes, esperança, variância e distribuições básicas.",
+          "companheiros": [
+            {
+              "titulo": "UFES — slides: probabilidade condicional, Bayes e variáveis aleatórias (PDF)",
+              "url": "https://lecon.ufes.br/sites/lecon.ufes.br/files/field/anexo/slides_-_probabilidade.pdf",
+              "tipo": "Slides Acadêmicos (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Estatística e Probabilidade",
+              "url": "https://pt.khanacademy.org/math/statistics-probability",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "SciPy — distribuições estatísticas (referência prática)",
+              "url": "https://docs.scipy.org/doc/scipy/reference/stats.html",
+              "tipo": "Documentação Oficial"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w05-seg",
+              "dia": "Segunda (01/02/2027)",
+              "texto": "Entender probabilidade condicional e distinguir eventos independentes de dependentes."
+            },
+            {
+              "id": "w05-ter",
+              "dia": "Terça (02/02/2027)",
+              "texto": "Resolver problemas com árvores de probabilidade e teorema de Bayes."
+            },
+            {
+              "id": "w05-qua",
+              "dia": "Quarta (03/02/2027)",
+              "texto": "Compreender variável aleatória, esperança e variância; diferenciar casos discretos e contínuos."
+            },
+            {
+              "id": "w05-qui",
+              "dia": "Quinta (04/02/2027)",
+              "texto": "Conhecer Bernoulli, binomial e normal e simular exemplos simples em Python."
+            },
+            {
+              "id": "w05-sex",
+              "dia": "Sexta (05/02/2027)",
+              "texto": "Resolver problemas integradores e interpretar o que uma distribuição representa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casa-05",
+      "ordem": "Casa 05",
+      "titulo": "Estatística Descritiva & Inferencial Básica",
+      "cavaleiroNome": "Aiolia de Leão",
+      "guardiao": "Aiolia de Leão · Guardião da Quinta Casa",
+      "falaGuardiao": "“Extraia a verdade oculta nos dados na velocidade da luz! Distribuições, variância e correlação iluminam o comportamento real das amostras.”",
+      "constelacao": "Leão",
+      "badgeColor": "text-orange-300 bg-orange-500/15 border-orange-400/40",
+      "semanasLabel": "Semanas 6 e 7/2027 (08/02/2027 a 19/02/2027 · Período de Férias)",
+      "resumoCurto": "População/amostra, média/mediana/quantis, variância/desvio-padrão, outliers, covariância/correlação, amostragem, viés e intervalos de confiança.",
+      "escopoEssencial": [
+        "População/amostra e tipos de variáveis",
+        "Média, mediana, quantis, variância e desvio-padrão",
+        "Leitura de distribuições, histogramas, boxplots e outliers",
+        "Covariância, correlação e análise exploratória de dados (EDA)",
+        "Noções de amostragem, estimador, viés e intervalos de confiança"
+      ],
+      "escopoComplementar": "Estimadores e viés, intervalos de confiança e testes de hipóteses (p-valor, erros tipo I/II) apenas como introdução conceitual.",
+      "escopoAdiar": "Inferência estatística avançada e cálculos formais profundos de testes de hipóteses.",
+      "svgSymbol": "<svg viewBox=\"0 0 64 64\" class=\"w-9 h-9 text-orange-300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\">\n    <circle cx=\"24\" cy=\"24\" r=\"9\" fill=\"rgba(251,146,60,0.2)\"/>\n    <path d=\"M31 18 C42 14, 50 22, 46 34 C43 42, 46 48, 52 48\" stroke-linecap=\"round\"/>\n  </svg>",
+      "semanas": [
+        {
+          "id": "sem-06-2027",
+          "titulo": "Semana 6/2027 — 08/02/2027 a 12/02/2027",
+          "focoEssencial": "População e amostra, tipos de variáveis, média/mediana/quantis, variância/desvio-padrão, leitura de distribuições, outliers, covariância e correlação. Introdução à análise exploratória de dados (EDA).",
+          "focoComplementar": "Correlação como leitura introdutória e prática inicial com Pandas.",
+          "orientacao": "Focar média, mediana, quantis, variância, desvio-padrão, histogramas, boxplots e outliers; correlação como leitura introdutória.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — Como resumir dados quantitativos",
+              "url": "https://pt.khanacademy.org/math/probability/data-distributions-a1/summarizing-quantitative-data",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Como explorar dados numéricos bivariados: dispersão e correlação",
+              "url": "https://pt.khanacademy.org/math/statistics-probability/describing-relationships-quantitative-data",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Pandas — Getting started",
+              "url": "https://pandas.pydata.org/docs/getting_started/index.html",
+              "tipo": "Documentação Oficial"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w06-seg",
+              "dia": "Segunda (08/02/2027)",
+              "texto": "Distinguir população, amostra, observação e tipos de variáveis."
+            },
+            {
+              "id": "w06-ter",
+              "dia": "Terça (09/02/2027)",
+              "texto": "Calcular e interpretar média, mediana, quantis, variância e desvio-padrão."
+            },
+            {
+              "id": "w06-qua",
+              "dia": "Quarta (10/02/2027)",
+              "texto": "Ler histogramas/boxplots, reconhecer assimetria e outliers; compreender covariância e correlação."
+            },
+            {
+              "id": "w06-qui",
+              "dia": "Quinta (11/02/2027)",
+              "texto": "Fazer EDA simples com Pandas/Matplotlib e registrar conclusões sobre um conjunto pequeno de dados."
+            },
+            {
+              "id": "w06-sex",
+              "dia": "Sexta (12/02/2027)",
+              "texto": "Revisar medidas e explicar quando cada resumo estatístico é útil e suas limitações."
+            }
+          ]
+        },
+        {
+          "id": "sem-07-2027",
+          "titulo": "Semana 7/2027 — 15/02/2027 a 19/02/2027",
+          "focoEssencial": "Noções de amostragem, variabilidade amostral, estimador e viés, erro padrão e interpretação de intervalos de confiança.",
+          "focoComplementar": "Ideia de teste de hipótese, p-valor e erros tipo I/II; sem cálculos ou formalismo aprofundados.",
+          "orientacao": "Estudar amostragem, estimador/viés e intervalo de confiança conceitualmente; testes de hipóteses apenas como introdução. Não é necessário percorrer a disciplina inteira da USP.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — Distribuições amostrais",
+              "url": "https://pt.khanacademy.org/math/statistics-probability/sampling-distributions-library/sample-proportions",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Intervalos de confiança e margem de erro",
+              "url": "https://pt.khanacademy.org/math/statistics-probability/confidence-intervals-one-sample/estimating-population-mean",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Testes de hipóteses (introdução)",
+              "url": "https://pt.khanacademy.org/math/probability/statistics-inferential/hypothesis-testing",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "USP Aberta — ementa SME0123",
+              "url": "https://uspaberta.ime.usp.br/disciplinas/SME0123",
+              "tipo": "Referência de Ementa (PT-BR)"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w07-seg",
+              "dia": "Segunda (15/02/2027)",
+              "texto": "Entender amostragem e por que amostras diferentes produzem resultados diferentes."
+            },
+            {
+              "id": "w07-ter",
+              "dia": "Terça (16/02/2027)",
+              "texto": "Compreender estimativa, estimador, viés e erro padrão de forma intuitiva."
+            },
+            {
+              "id": "w07-qua",
+              "dia": "Quarta (17/02/2027)",
+              "texto": "Interpretar intervalos de confiança sem confundi-los com probabilidade de um parâmetro fixo."
+            },
+            {
+              "id": "w07-qui",
+              "dia": "Quinta (18/02/2027)",
+              "texto": "Conhecer a lógica de teste de hipótese, p-valor e erros tipo I/II apenas conceitualmente."
+            },
+            {
+              "id": "w07-sex",
+              "dia": "Sexta (19/02/2027)",
+              "texto": "Resolver exercícios de interpretação e revisar limitações de conclusões baseadas em amostras."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casa-06",
+      "ordem": "Casa 06",
+      "titulo": "Otimização Matemática",
+      "cavaleiroNome": "Shaka de Virgem",
+      "guardiao": "Shaka de Virgem · Guardião da Sexta Casa",
+      "falaGuardiao": "“Feche os olhos para o ruído e siga o gradiente rumo ao ponto mínimo. A convergência exige equilíbrio preciso no tamanho do passo.”",
+      "constelacao": "Virgem",
+      "badgeColor": "text-emerald-300 bg-emerald-500/15 border-emerald-400/40",
+      "semanasLabel": "Semana 8/2027 (22/02/2027 a 26/02/2027 · Período de Férias)",
+      "resumoCurto": "Funções objetivo, minimização/maximização, derivadas e gradientes, mínimos locais/globais, métodos de descida, tamanho do passo e convergência.",
+      "escopoEssencial": [
+        "Funções objetivo e problemas de minimização/maximização",
+        "Derivadas e gradientes como direção de crescimento/decrescimento",
+        "Mínimos locais e globais",
+        "Métodos de descida (gradient descent), tamanho do passo e convergência em funções simples"
+      ],
+      "escopoComplementar": "Implementação visual de descida do gradiente em funções matemáticas simples com NumPy.",
+      "escopoAdiar": "Treinamento de modelos, funções de perda de redes neurais e otimizadores específicos (SGD aplicado a modelos, Momentum, Adam, RMSprop) — ficam para a Fase 2.",
+      "svgSymbol": "<svg viewBox=\"0 0 64 64\" class=\"w-9 h-9 text-emerald-300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\">\n    <path d=\"M16 18 V44 M16 24 C22 18, 28 18, 28 26 V44 M28 24 C34 18, 40 18, 40 26 V46 C40 52, 48 52, 50 44\" stroke-linecap=\"round\"/>\n    <path d=\"M40 34 C46 30, 52 34, 46 42 L36 50\" stroke-linecap=\"round\"/>\n  </svg>",
+      "semanas": [
+        {
+          "id": "sem-08-2027",
+          "titulo": "Semana 8/2027 — 22/02/2027 a 26/02/2027",
+          "focoEssencial": "Funções objetivo, problemas de minimização/maximização, derivada e gradiente, mínimos locais/globais, métodos de descida, tamanho do passo e convergência em funções matemáticas simples.",
+          "focoComplementar": "Fora do escopo: treinamento de modelos, funções de perda de redes neurais e otimizadores como Adam.",
+          "orientacao": "Usar funções matemáticas simples para máximos/mínimos, gradiente, tamanho do passo e convergência; não estudar loss de redes, Adam ou backpropagation.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — Otimização de funções multivariáveis",
+              "url": "https://pt.khanacademy.org/math/multivariable-calculus/applications-of-multivariable-derivatives/optimizing-multivariable-functions",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — Aplicações de derivadas multivariáveis (Método do gradiente e pontos críticos)",
+              "url": "https://pt.khanacademy.org/math/multivariable-calculus/applications-of-multivariable-derivatives",
+              "tipo": "Curso Interativo (PT-BR)"
+            },
+            {
+              "titulo": "NumPy — documentação",
+              "url": "https://numpy.org/doc/stable/",
+              "tipo": "Documentação Oficial"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w08-seg",
+              "dia": "Segunda (22/02/2027)",
+              "texto": "Identificar funções objetivo e formular problemas simples de minimização/maximização."
+            },
+            {
+              "id": "w08-ter",
+              "dia": "Terça (23/02/2027)",
+              "texto": "Interpretar derivadas e gradientes como informação sobre a direção de crescimento/decrescimento."
+            },
+            {
+              "id": "w08-qua",
+              "dia": "Quarta (24/02/2027)",
+              "texto": "Compreender mínimos locais/globais, métodos de descida e tamanho do passo."
+            },
+            {
+              "id": "w08-qui",
+              "dia": "Quinta (25/02/2027)",
+              "texto": "Implementar um método de descida para uma função matemática simples em Python/NumPy e visualizar os passos."
+            },
+            {
+              "id": "w08-sex",
+              "dia": "Sexta (26/02/2027)",
+              "texto": "Analisar convergência e critérios de parada; deixar a aplicação a treinamento de modelos para a Fase 2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "templo-mestre",
+      "ordem": "Templo do Grande Mestre",
+      "titulo": "Síntese, Diagnóstico & Marco da Fase 1",
+      "cavaleiroNome": "Grande Mestre do Santuário",
+      "guardiao": "Santuário de Atena · Julgamento Final do Mundo 01",
+      "falaGuardiao": "“Você atravessou todas as Casas dos Fundamentos Matemáticos. Prove seu domínio integrador para despertar o Mundo 02: Machine Learning!”",
+      "constelacao": "Atena",
+      "badgeColor": "text-amber-200 bg-amber-500/20 border-amber-300/60",
+      "semanasLabel": "Semana 9/2027 (01/03/2027 a 05/03/2027 · Período de Férias)",
+      "resumoCurto": "Síntese e diagnóstico dos conteúdos essenciais: funções, vetores/matrizes, derivadas/gradientes, probabilidade, estatística e otimização.",
+      "escopoEssencial": [
+        "Diagnóstico das lacunas reais dos conteúdos essenciais",
+        "Exercícios integradores de funções, vetores/matrizes e derivadas/gradientes",
+        "Exercícios de probabilidade e interpretação de resumos estatísticos",
+        "Revisão de notebook curto com operações matriciais, derivadas numéricas, simulação probabilística e otimização",
+        "Avaliação cumulativa e decisão de prontidão para liberar o Mundo 02 (Machine Learning)"
+      ],
+      "escopoComplementar": "A conexão com ML/DL nesta semana é apenas conceitual; não há projeto final independente nem entrega de portfólio na Fase 1.",
+      "escopoAdiar": "Materiais de otimização aplicada a redes neurais ficam para a Fase 2.",
+      "svgSymbol": "<svg viewBox=\"0 0 64 64\" class=\"w-9 h-9 text-amber-300\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\">\n    <path d=\"M32 8 L32 56 M20 20 L44 20 M24 14 L32 8 L40 14\" stroke-linecap=\"round\"/>\n    <circle cx=\"32\" cy=\"34\" r=\"10\" fill=\"rgba(251,191,36,0.2)\"/>\n  </svg>",
+      "semanas": [
+        {
+          "id": "sem-09-2027",
+          "titulo": "Semana 9/2027 — 01/03/2027 a 05/03/2027",
+          "focoEssencial": "Síntese e diagnóstico dos conteúdos essenciais: funções, vetores/matrizes, derivadas/gradientes, probabilidade, estatística e otimização.",
+          "focoComplementar": "A conexão com ML/DL será apenas conceitual; a aplicação prática será estudada nas fases seguintes.",
+          "orientacao": "Usar somente para revisar os fundamentos essenciais estudados; materiais de otimização aplicada a redes neurais ficam para a Fase 2.",
+          "companheiros": [
+            {
+              "titulo": "Khan Academy — revisão de Álgebra Linear",
+              "url": "https://pt.khanacademy.org/math/algebra-home/alg-vectors/alg-vector-basics",
+              "tipo": "Revisão (PT-BR)"
+            },
+            {
+              "titulo": "Khan Academy — revisão de Estatística e Probabilidade",
+              "url": "https://pt.khanacademy.org/math/statistics-probability",
+              "tipo": "Revisão (PT-BR)"
+            },
+            {
+              "titulo": "NumPy — Linear algebra",
+              "url": "https://numpy.org/doc/stable/reference/routines.linalg.html",
+              "tipo": "Documentação Oficial"
+            }
+          ],
+          "batalhas": [
+            {
+              "id": "w09-seg",
+              "dia": "Segunda (01/03/2027)",
+              "texto": "Fazer diagnóstico dos conteúdos essenciais e separar lacunas reais de tópicos apenas complementares."
+            },
+            {
+              "id": "w09-ter",
+              "dia": "Terça (02/03/2027)",
+              "texto": "Resolver exercícios integradores de funções, vetores/matrizes e derivadas/gradientes."
+            },
+            {
+              "id": "w09-qua",
+              "dia": "Quarta (03/03/2027)",
+              "texto": "Resolver exercícios de probabilidade e interpretar resumos estatísticos de um conjunto de dados."
+            },
+            {
+              "id": "w09-qui",
+              "dia": "Quinta (04/03/2027)",
+              "texto": "Revisar um notebook curto com operações matriciais, derivadas numéricas, simulação probabilística e visualização de otimização; não é projeto de portfólio."
+            },
+            {
+              "id": "w09-sex",
+              "dia": "Sexta (05/03/2027)",
+              "texto": "Avaliação cumulativa dos fundamentos essenciais, plano de revisão pontual e decisão de prontidão para ML."
+            },
+            {
+              "id": "w09-marco",
+              "dia": "MARCO DA FASE 1",
+              "texto": "Demonstrar compreensão funcional de álgebra e funções, álgebra linear, cálculo, probabilidade, estatística e otimização, resolvendo exercícios e interpretando implementações curtas. Só então iniciar a Fase 2."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

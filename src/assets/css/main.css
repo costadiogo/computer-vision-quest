@@ -1,0 +1,23 @@
+body {
+  background-color: #050814;
+  color: #f1f5f9;
+  overflow-x: hidden;
+}
+
+/* Scrollbar estilizada */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050814;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+  border: 1px solid rgba(251, 191, 36, 0.25);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b45309;
+}
+
